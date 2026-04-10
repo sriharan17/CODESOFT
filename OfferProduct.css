@@ -1,0 +1,37 @@
+.offer-products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 30px;
+  
+  
+}
+
+.offer-product-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border:1px solid #20d1f0;
+  transition: 0.2s;
+}
+
+.offer-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.offer-product-card button {
+  background-color: #ffcc00;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+.offer-product-card button:hover {
+  background-color: #e6b800;
+}
+.offer-product-card img {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+}

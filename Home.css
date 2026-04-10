@@ -1,0 +1,119 @@
+.home-container {
+  text-align: center;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #00c6ff, #007bff);
+  color: white;
+  padding: 50px 20px;
+  margin-top:30px;
+}
+
+.shop-btn {
+  padding: 12px 25px;
+  margin-top: 15px;
+  background: yellow;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* CATEGORY */
+.categories {
+  padding: 40px 20px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) ;
+  margin-top: 20px;
+  grid-gap: 20px;
+  
+ 
+}
+
+.category-card {
+  padding: 30px;
+  background: rgb(197, 139, 239);
+    border-radius: 10px;
+    transition: 0.2s;
+  cursor: pointer;
+}
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(13, 234, 90, 0.2);
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px;
+  font-size: 18px;
+  background-color: linear-gradient(to right, yellow, orange);
+}
+.footer{
+  background-color: rgb(39, 55, 232);
+  color:aliceblue;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding: 60px 70px;
+  margin: auto;
+  margin-top:40px;
+}
+
+.footer h3{
+  font-size: 24px;
+  gap:10px;
+}
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  padding: 20px ;
+  text-align: center;
+  width:70%;
+  margin-right: 80%;
+  gap:10px;
+  
+}
+.footer-section1{
+  
+  display: flex;
+  flex-direction: column;
+  padding: 20px ;
+  text-align: center;
+ width:70%;
+  margin-right: 100%;
+  gap:10px;
+}
+.footer-section2{
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
+  margin-right: 80%;
+  gap:10px;
+  width:70%;
+
+}
+.footer-section3{
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
+  margin-right: 80%;
+  gap:10px;
+  width:70%;
+ 
+}
+.copyright{
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(39, 55, 232);
+  color:aliceblue;
+}

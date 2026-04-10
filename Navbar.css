@@ -1,0 +1,78 @@
+.Navbar{
+    display: flex;
+    background-color: rgba(55, 55, 193, 0.934);
+    padding: 10px 30px;
+    border-radius: 20px ;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-size: 13px;
+    font-weight: bold;
+    color:aliceblue;
+}
+.logo{
+    width:150px;
+   
+   
+}
+
+.Nav-head{
+    display: flex;
+    align-items: center;
+     
+}
+.p{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color:aliceblue;
+    
+}
+.nav-link ul{
+    display: flex;
+    gap:20px;
+    list-style: none;
+    margin-left:300px;
+    
+
+}
+.nav-link a{
+    color:aliceblue;
+    font-size: large;
+    text-decoration: none;
+
+}
+.nav-link a:hover{
+   
+    border-radius: 30px;
+    padding:10px 10px;
+    cursor:pointer;
+    border: 2px solid rgb(184, 231, 13);
+}
+.cart{
+    width:50px;
+    margin-left:100px;
+    cursor:pointer;
+    border-radius: 30px;
+    padding:5px 5px;
+    border: 2px solid rgb(23, 249, 231);
+    align-items: center;
+}
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap:10px;
+    cursor: pointer;
+    list-style-type: none;
+  
+
+}
+.cart-link a {
+    color: aliceblue;
+    font-size: normal;
+    text-decoration: none;
+
+}
+.cart-link a:hover {
+    border-radius: 30px;
+    padding: 10px 10px;
+    border: 2px solid rgb(184, 231, 13);
+}
